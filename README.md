@@ -20,9 +20,11 @@ In stints:
 data in the last three bullet points stays the same across each row in a person's stay, while book_in/out_date_time is stint-specific. 
 
 In arrests/stays: 
+
 • apprehension_city_original and apprehension_state_filled_in
 
 In EOIR cases: 
+
 • bond_decision_first and court_first 
 
 Note about using stints dataset:
