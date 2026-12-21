@@ -33,11 +33,16 @@ The stints dataset includes multiple rows for each person, one for each “stint
 When using this dataset, make sure to account for this. In this analysis, I do so by often using .groupby(“column”)[“unique_identifier”].nunique(), or by creating subsets of the data with .drop_duplicates where only one row is kept for each unique_identifier, when that’s appropriate.
 
 In this analysis, the data is cleaned and prepped with the following steps:
+
 • stints data is filtered, using the unique_identifiers in arrests/stays, to only those who were first arrested in New York State. 
+
 • for stints, add columns for:
-- circuit court of appeals by mapping states
-- Voluntary departure (true/false)
-- case_ongoing (true/false): whether case_category column indicates a person's immigration case has never been ruled on by a judge.
+
+  - circuit court of appeals by mapping states
+  
+  - Voluntary departure (true/false)
+
+  - case_ongoing (true/false): whether case_category column indicates a person's immigration case has never been ruled on by a judge.
 
 • for cases, also create a circuit column by mapping "court_first" values. 
 
