@@ -6,10 +6,15 @@ The first two datasets can be joined and used together via unique_identifiers to
 The following columns, among others, are relevant to analysis: 
 
 In stints: 
+
 • unique_identifier — an anonymized string for every person in the dataset which can be used to link them across multiple stints/rows
+
 • book_in_date_time and book_out_date_time — the timestamp that each individual stint began and ended respectively
+
 • stay_book_in_date_time and stay_book_out_date_time- timestamps for beginning and ending of a person's entire stay in detention.
+
 • detention_facility
+
 • case_category: the status of a person's immigration case. 
 
 data in the last three bullet points stays the same across each row in a person's stay, while book_in/out_date_time is stint-specific. 
